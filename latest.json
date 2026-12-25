@@ -1,10 +1,11 @@
 {
-  "number": 40,
-  "version": "6bc9c6b",
+  "number": 41,
+  "version": "24455f9",
   "date": "2026-12-25",
-  "file": "Karaoke-Family-Edition-6bc9c6b.zip",
-  "sha256": "4c9482866152060b651d17935f92b12b643f504bce1b7c5ee6fd80964639cac0",
+  "file": "Karaoke-Family-Edition-24455f9.zip",
+  "sha256": "d285c9355693872018a3defb5167b9dfcb88678f447b4e62a6189df88a52f7ba",
   "notes": [
+    "เปลี่ยนที่เก็บไฟล์อัปเดตเป็น Karaoke_FamilyEdition",
     "เสียงเปิดไมค์และไฟฉายส่องชื่อคนร้องก่อนเริ่มเพลง นับถอยหลัง 5 วินาที",
     "โปรแกรมหารุ่นใหม่และอัปเดตตัวเองได้ตอนเปิด Start-Karaoke.bat"
   ]

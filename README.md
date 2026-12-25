@@ -4,7 +4,7 @@
 
 ## ติดตั้งครั้งแรก
 
-1. [ดาวน์โหลดไฟล์ติดตั้ง](https://github.com/TeNt102/Update_Nonestop/raw/main/Karaoke-Family-Edition-6bc9c6b.zip) แล้วแตก ZIP ไว้ในโฟลเดอร์ถาวร เช่น `D:\Karaoke`
+1. [ดาวน์โหลดไฟล์ติดตั้ง](https://github.com/TeNt102/Karaoke_FamilyEdition/raw/main/Karaoke-Family-Edition-24455f9.zip) แล้วแตก ZIP ไว้ในโฟลเดอร์ถาวร เช่น `D:\Karaoke`
 2. เปิด **Install-Update.bat** แล้วรอจนขึ้น “พร้อมใช้งาน”
 3. เปิด **Start-Karaoke.bat** ทุกครั้งที่จะร้อง วิธีใช้อยู่ใน **Quick-Start-TH.html**
 
@@ -12,7 +12,8 @@
 
 ไม่ต้องโหลดอะไรใหม่ เมื่อเปิด **Start-Karaoke.bat** โปรแกรมจะบอกเองถ้ามีรุ่นใหม่ แล้วอัปเดตให้ เพลงและซับที่แก้ไว้ยังอยู่ครบ
 
-## รุ่นล่าสุด 6bc9c6b (2026-12-25)
+## รุ่นล่าสุด 24455f9 (2026-12-25)
 
+- เปลี่ยนที่เก็บไฟล์อัปเดตเป็น Karaoke_FamilyEdition
 - เสียงเปิดไมค์และไฟฉายส่องชื่อคนร้องก่อนเริ่มเพลง นับถอยหลัง 5 วินาที
 - โปรแกรมหารุ่นใหม่และอัปเดตตัวเองได้ตอนเปิด Start-Karaoke.bat
